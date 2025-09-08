@@ -1,0 +1,129 @@
+/* ----- LOGIN BOX STYLES ----- */
+#login-box {
+  width: 350px;
+  margin: 160px auto;
+  padding: 40px 30px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.5);
+  text-align: center;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#login-box h2 {
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+#login-box input[type="text"] {
+  width: 80%;
+  padding: 14px 12px;
+  margin-bottom: 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  box-shadow: inset 0 1px 4px rgba(255, 255, 255, 0.3);
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+#login-box input[type="text"]:focus {
+  background-color: #ececff;
+  box-shadow: 0 0 8px #fff;
+  outline: none;
+}
+
+#login-box button {
+  width: 85%;
+  padding: 14px 12px;
+  background: #fff;
+  color: #764ba2;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.6);
+  transition: background 0.3s, color 0.3s;
+}
+
+#login-box button:hover {
+  background: #5a3ea1;
+  color: #fff;
+  box-shadow: 0 5px 20px #5a3ea1;
+}
+
+/* ----- SEARCH PAGE STYLES ----- */
+body {
+  font-family: Arial, sans-serif;
+  background: #262c36;
+  margin: 0;
+  color: #fff;
+  padding: 20px;
+}
+
+#main-app {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #35323a;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #222;
+}
+
+input[type=text],
+select {
+  padding: 12px;
+  width: 95%;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #262c36;
+}
+
+#playlist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 15px;
+  justify-content: flex-start;
+}
+
+.song-item {
+  background: #443c53;
+  border-radius: 10px;
+  padding: 10px;
+  width: 140px;
+  text-align: center;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.song-item:hover {
+  transform: scale(1.05);
+}
+
+.song-item img {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  object-fit: cover;
+}
+
+.song-title {
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #fff;
+}
+
+audio {
+  width: 100%;
+  outline: none;
+  border-radius: 6px;
+  max-height: 30px;
+}

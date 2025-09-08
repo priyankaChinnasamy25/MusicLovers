@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>MusicLovers - Multilingual Songs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="login-box">
+    <h2>MusicLovers Login</h2>
+    <input type="text" id="username" placeholder="Enter Name" />
+    <button id="login-btn">Login</button>
+  </div>
+
+  <div id="main-app" style="display:none;">
+    <h2>Welcome, <span id="user-name"></span>!</h2>
+    <label for="language-select" style="display:block; margin-bottom:8px;">Select Language:</label>
+    <select id="language-select" aria-label="Select language for songs">
+      <option value="Tamil">Tamil</option>
+      <option value="Hindi">Hindi</option>
+      <option value="English">English</option>
+      <option value="Telugu">Telugu</option>
+      <option value="Kannada">Kannada</option>
+      <option value="Malayalam">Malayalam</option>
+    </select>
+    <input type="text" id="song-search" placeholder="Search songs or singers..." />
+    <div id="playlist"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
